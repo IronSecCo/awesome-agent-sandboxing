@@ -32,7 +32,7 @@ Run agents on infrastructure you control, with the sandbox as part of the runtim
 - [OpenHands](https://github.com/All-Hands-AI/OpenHands) - Autonomous software-development agent that executes actions inside a per-session Docker sandbox runtime. Open source (MIT).
 - [gVisor + Docker sandbox recipes](https://gvisor.dev/docs/user_guide/quick_start/docker/) - Reference for wiring the `runsc` runtime under Docker to sandbox untrusted workloads, a common building block for DIY agent runtimes.
 - [Open Interpreter](https://github.com/OpenInterpreter/open-interpreter) - Runs LLM-generated code locally; offers a `--os` / offline mode and documents containerized execution for isolating that code. Open source (AGPLv3).
-- [FinShield](https://github.com/finogeeks/finsafe) - Windows x64 sandbox launcher for Hermes Desktop that confines the execution Host in AppContainer while keeping the desktop UI outside the sandbox (binary distribution).
+- [FinShield](https://github.com/finogeeks/finsafe) - OS-level sandboxing for multiple AI agents on Windows, macOS and Linux using AppContainer, Seatbelt or bubblewrap, with platform-dependent file, process and network controls, optional outbound request inspection and published evaluation records (binary distribution).
 
 ## Hosted agent sandbox platforms
 
