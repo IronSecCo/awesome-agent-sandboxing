@@ -52,6 +52,7 @@ The isolation technologies that back most of the above.
 - [Sysbox](https://github.com/nestybox/sysbox) - Container runtime that enhances isolation (user-namespace by default, no privileged mode) and lets containers run Docker/systemd inside, a rootless-friendly hardening layer. (Apache-2.0.)
 - [Nabla containers](https://github.com/nabla-containers/runnc) - Unikernel-style containers that drastically reduce the host syscall surface a container can reach. (Research / ISC.)
 - [runc rootless](https://github.com/opencontainers/runc) - The reference OCI runtime; rootless mode plus user namespaces is the baseline hardening step for shared-kernel containers. (Apache-2.0.)
+- [Cantainer](https://github.com/cantainer/cantainer) - Experimental MIT/Apache-2.0 rootless process sandbox for agent tools and MCP servers, using Landlock and seccomp on Linux to enforce per-executable permissions.
 
 ## MicroVM isolation
 
